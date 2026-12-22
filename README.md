@@ -74,6 +74,7 @@ Feel free to contribute! Pull requests and issues recommendation are welcome.
 
 | Paper | Venue | Date | Resources |
 |-------|-------|------|-----------|
+| ![Star](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star) <br> [**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**](https://arxiv.org/abs/2610.32177) | arXiv | 2026-10 | [GitHub](https://github.com/neuroailab/psi-0.6) |
 | ![Star](https://img.shields.io/github/stars/yfzhang114/Thyme.svg?style=social&label=Star) <br> [**Thyme: Think Beyond Images**](https://arxiv.org/abs/2508.11630) | arXiv | 2025-08 | [GitHub](https://github.com/yfzhang114/Thyme) |
 
 
